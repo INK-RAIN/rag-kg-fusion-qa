@@ -1,0 +1,8 @@
+# Environments & Keys
+.env
+DsKey
+ENVIRONMENT_MEMORY.md
+venv/
+__pycache__/
+*.pyc
+data/storage/
